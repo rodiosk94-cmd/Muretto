@@ -1,7 +1,7 @@
 {
- "controllato": "2026-11-28T16:19:28Z",
+ "controllato": "2026-11-28T21:47:09Z",
  "riepilogo": {
-  "completo": 72,
+  "completo": 73,
   "lacune lievi": 30,
   "lacune gravi": 6
  },
@@ -1342,6 +1342,16 @@
    "gp": "Lusail",
    "sessione": "Practice 3",
    "session_key": 11423,
+   "parziale": true,
+   "stato": "completo",
+   "problemi": []
+  },
+  {
+   "anno": 2026,
+   "round": 22,
+   "gp": "Lusail",
+   "sessione": "Qualifying",
+   "session_key": 11424,
    "parziale": true,
    "stato": "completo",
    "problemi": []
