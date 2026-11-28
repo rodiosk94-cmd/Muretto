@@ -1,8 +1,8 @@
 {
- "controllato": "2026-11-28T16:20:05Z",
+ "controllato": "2026-11-28T21:47:37Z",
  "riepilogo": {
   "completo": 34,
-  "lacune lievi": 62,
+  "lacune lievi": 63,
   "lacune gravi": 11
  },
  "sessioni": [
@@ -1590,6 +1590,21 @@
     {
      "gravita": "lieve",
      "testo": "Export: telemetria valida nel 82% dei giri"
+    }
+   ]
+  },
+  {
+   "anno": 2026,
+   "round": 22,
+   "gp": "Lusail",
+   "sessione": "Practice 3",
+   "session_key": 11423,
+   "parziale": true,
+   "stato": "lacune lievi",
+   "problemi": [
+    {
+     "gravita": "lieve",
+     "testo": "Export: telemetria valida nel 78% dei giri"
     }
    ]
   }
