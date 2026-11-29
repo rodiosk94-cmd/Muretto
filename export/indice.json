@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T21:46:14Z",
+ "aggiornato": "2026-11-29T19:32:31Z",
  "sessioni": [
   {
    "evento": "Australian Grand Prix",
@@ -5095,6 +5095,55 @@
    ],
    "scaricato": "2026-11-28T21:46:14Z",
    "cartella": "2026-lusail/Q"
+  },
+  {
+   "evento": "Qatar Grand Prix",
+   "luogo": "Lusail",
+   "sessione": "Race",
+   "session_key": 11428,
+   "inizio": "2026-11-29T16:00:00+00:00",
+   "fine": "2026-11-29T18:00:00+00:00",
+   "piloti_top": [
+    "NOR",
+    "VER",
+    "HAD",
+    "ANT",
+    "LEC",
+    "HAM",
+    "RUS",
+    "PIA"
+   ],
+   "piloti_telemetria": [
+    "NOR",
+    "VER",
+    "BOR",
+    "HAD",
+    "GAS",
+    "PER",
+    "ANT",
+    "ALO",
+    "LEC",
+    "STR",
+    "ALB",
+    "HUL",
+    "LAW",
+    "LIN",
+    "COL",
+    "HAM",
+    "CAM",
+    "SAI",
+    "RUS",
+    "BOT",
+    "PIA",
+    "BEA"
+   ],
+   "giri": 1131,
+   "giri_telemetria_valida": [
+    1058,
+    1131
+   ],
+   "scaricato": "2026-11-29T19:32:31Z",
+   "cartella": "2026-lusail/R"
   }
  ]
 }
