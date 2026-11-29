@@ -1,9 +1,9 @@
 {
- "controllato": "2026-11-28T21:47:09Z",
+ "controllato": "2026-11-29T19:43:19Z",
  "riepilogo": {
   "completo": 73,
   "lacune lievi": 30,
-  "lacune gravi": 6
+  "lacune gravi": 7
  },
  "sessioni": [
   {
@@ -1355,6 +1355,29 @@
    "parziale": true,
    "stato": "completo",
    "problemi": []
+  },
+  {
+   "anno": 2026,
+   "round": 22,
+   "gp": "Lusail",
+   "sessione": "Race",
+   "session_key": 11428,
+   "parziale": true,
+   "stato": "lacune gravi",
+   "problemi": [
+    {
+     "gravita": "grave",
+     "testo": "giri mancanti (8): HAM 56/57, LEC 56/57, HAD 56/57, LAW 55/56, BOR 55/56, BEA 55/56, HUL 55/56, COL 55/56"
+    },
+    {
+     "gravita": "lieve",
+     "testo": "numeri di giro saltati: HAD 22; HAM 22; LEC 22; LAW 22; BEA 22; BOR 22; COL 22; HUL 22"
+    },
+    {
+     "gravita": "lieve",
+     "testo": "meteo: 2 letture con la pista a 0 °C (da scartare)"
+    }
+   ]
   }
  ]
 }

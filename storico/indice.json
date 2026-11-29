@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-11-28T21:47:05Z",
+ "aggiornato": "2026-11-29T19:43:15Z",
  "fermato": null,
- "richieste": 57,
+ "richieste": 68,
  "file": [
   {
    "file": "storico/2023/01-bahrain-grand-prix.json.gz",
@@ -2017,16 +2017,17 @@
     "Practice 1",
     "Practice 2",
     "Practice 3",
-    "Qualifying"
+    "Qualifying",
+    "Race"
    ],
-   "giri_gara": 0,
-   "partenze": 0,
-   "energia": 117,
+   "giri_gara": 1135,
+   "partenze": 1,
+   "energia": 159,
    "energia_errori": [],
    "errori": [],
-   "scaricato": "2026-11-28T21:45:25Z",
+   "scaricato": "2026-11-29T19:41:11Z",
    "parziale": true,
-   "kb": 538
+   "kb": 1380
   }
  ],
  "circuiti": [
